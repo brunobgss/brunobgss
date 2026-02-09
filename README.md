@@ -1,6 +1,6 @@
 ## Hi, I'm Bruno 👋
 
-Software Engineer focused on building real-world SaaS and scalable systems.
+Software Engineer focused on building scalable real-world systems.
 
 ### What I build
 - Web platforms
