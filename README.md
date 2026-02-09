@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I'm Bruno 👋
 
-<!--
-**brunobgss/brunobgss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer focused on building real-world SaaS and scalable systems.
 
-Here are some ideas to get you started:
+### What I build
+- Web platforms
+- APIs
+- Automations
+- Digital products
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech
+- TypeScript
+- Node.js
+- React
+- PostgreSQL
+- Docker
+
+### Projects
+- **Officineer Pro** – Automotive workshop management SaaS  
+- **Atelie Pro** – Creative business management platform  
+- **Zeus Finance** – Personal finance system
+
+
+### Current goal
+Work as a software engineer in global tech companies.
