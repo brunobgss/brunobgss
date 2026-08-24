@@ -17,7 +17,7 @@ Software Engineer focused on building scalable real-world systems.
 
 ### Projects
 - **Officineer Pro** – Automotive workshop management SaaS  
-- **Atelie Pro** – Creative business management platform  
+- **Atelie Pro** – Atelie Pro – Creative business management platform (private repo, in production)  
 - **Zeus Finance** – Personal finance system
 
 
