@@ -22,4 +22,4 @@ Software Engineer focused on building scalable real-world systems.
 
 
 ### Current goal
-Work as a software engineer in global tech companies.
+Open to remote collaboration and long-term projects
